@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder: five EQ bars -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M33,48h6v18h-6z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M42,38h6v28h-6z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M51,44h6v22h-6z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M60,34h6v32h-6z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M69,50h6v16h-6z" />
+</vector>
